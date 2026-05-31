@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.idea/
+mnist_data/
+digit_model.joblib
+*.pyc
